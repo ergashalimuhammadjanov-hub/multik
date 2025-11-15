@@ -1,0 +1,389 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Bakbak+One&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+}
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+nav .imgs {
+  display: flex;
+  align-items: center;
+}
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0px;
+  font-family: "Inter", sans-serif;
+  border: 2px solid yellow;
+  border-radius: 5px;
+  margin: 0 auto;
+}
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style-type: none;
+}
+nav ul a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 1);
+  font-weight: 400;
+  font-size: 18px;
+}
+nav .btns {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+nav .btns button {
+  padding: 10px 18px;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  background: linear-gradient(94.86deg, #91bf01 10.96%, #445900 107%);
+  font-weight: 700;
+  font-size: 18px;
+  color: #000000;
+  transition: all 0.3s ease-in-out;
+}
+
+nav button:hover {
+  background: #fec12a;
+  box-shadow: 0px 0px 30px #fec12a;
+}
+
+/* HERO */
+.hero {
+  font-family: "Inter", sans-serif;
+}
+.hero .container img {
+  width: 100%;
+}
+
+.hero .container h1 {
+  font-weight: 700;
+  font-size: 90px;
+  background: linear-gradient(90deg, #ff5301 0%, #fec12a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+}
+.hero .container p {
+  font-weight: 400;
+  font-size: 20px;
+  color: #ffffff;
+  width: 800px;
+  text-align: center;
+  margin: 0 auto;
+  margin-top: 20px;
+}
+.hero .container .btns {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.hero .container .btns button {
+  padding: 15px 25px;
+  background: transparent;
+  color: #ffffff;
+  border: none;
+  border: 2px solid #b68a1a;
+  font-weight: 600;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.hero .container .btns button:hover {
+  background: linear-gradient(90deg, #ff5301 0%, #fec12a 100%);
+  border: none;
+}
+
+.hero .links {
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  border-bottom: 1px solid olive;
+  border-top: 1px solid olive;
+  margin-bottom: 50px;
+  margin-top: 30px;
+  padding: 15px 0px;
+}
+.hero .links .img {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* MAIN */
+main {
+  font-family: "Inter", sans-serif;
+}
+main .itworks {
+  background-image: url("./imgs/mainbachimg.png");
+  background-repeat: no-repeat;
+  width: 100%;
+  background-size: 100%;
+  background-position: center;
+  padding: 170px 0px;
+  margin-bottom: 200px;
+  margin-top: -130px;
+  font-family: "Bakbak One", sans-serif;
+}
+.itworks h1 {
+  background: linear-gradient(90deg, #ff5301 0%, #fec12a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  margin-top: -50px;
+  font-weight: 700;
+  font-size: 100px;
+}
+.itworks .container {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 50px;
+}
+.itworks .container .box {
+  width: 300px;
+  height: 200px;
+  background: #141b22;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.itworks .container .box:hover {
+  border-right: 4px solid red;
+  border-left: 4px solid blue;
+}
+
+.itworks .container .box img {
+  width: 45px;
+  margin-top: -20px;
+  margin-bottom: 15px;
+}
+
+.itworks .container .box h4 {
+  background: #21e786;
+  font-weight: 600;
+  font-size: 20px;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+}
+.itworks .container .box p {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 21px;
+}
+
+
+main .prizes {
+  margin-top: -200px;
+  background-image: url("./imgs/LEveling\ Up.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-bottom: 100px;
+  padding: 250px 0px;
+}
+.prizes h1 {
+  background: linear-gradient(90deg, #FF5301 0%, #FEC12A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  font-size: 100px;
+  margin-top: -260px;
+  text-align: center;
+}
+.prizes p {
+  color: #000000;
+  font-weight: 400;
+  font-size: 20px;
+  width: 650px;
+  text-align: center;
+  margin: 0 auto;
+  text-transform: capitalize;
+}
+
+.prizes .container .box .card{
+  width: 290px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 30px 0px;
+  background-color: black;
+  border-radius: 12px;
+  border: 2px solid #FF5301;
+  transition: all 0.2s ease-in-out;
+}
+.prizes .container .box .card .stars{
+  display: flex;
+  margin: 0 auto;
+  padding-top: 10px;
+  margin-bottom: 20px;
+}
+
+.prizes .container .box .card .victory{
+  display: flex;
+  margin: 0 auto;
+  margin-bottom: 30px;
+}
+
+.prizes .container .box .card .almaz{
+  display: flex;
+  margin: 0 auto;
+  margin-bottom: 0px;
+}
+.prizes .container .box .card .pul{
+  width: 122px;
+}
+.prizes .container .box .card .price{
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+.prizes .container .box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin-top: 60px;
+
+}
+
+.prizes .container .box .card:hover{
+  cursor: pointer;
+  transform: scale(1.05);
+  box-shadow: 0px 0px 35px black;
+}
+
+main .subscribe{
+  background-image: url(./imgs/mainfooter.png);
+  padding: 50px 0px;
+  margin-top: -100px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+main .subscribe .container{
+  color: white;
+  margin-top: -20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+main .subscribe h3{
+  font-weight: 700;
+  font-size: 32px;
+  text-align: center;
+
+}
+main .subscribe h1{
+  text-align: center;
+  font-weight: 700;
+  color: #000000;
+  font-size: 90px;
+  margin-bottom: 40px;
+}
+
+.search{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  width: 350px;
+  margin: 20 auto;
+  background-color: #000000;
+  border-radius: 10px;
+}
+.search input{
+  background: transparent;
+  outline: none;
+  border: none;
+  color: white;
+}
+.search button{
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background-color: #FEC200;
+  font-weight: 600;
+  margin-left: 90px;
+}
+.subscribe .imgs{
+  margin-top: 40px;
+  
+}
+.subscribe .imgs img{
+  width: 90px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer .container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  margin-top: 70px;
+  gap: 60px;
+}
+footer .container .bir{
+  margin-top: -30px;
+}
+footer .container .bir img{
+  margin-bottom: 20px;
+}
+footer .container .bir p{
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+footer .container .ikki h3{
+  margin-top: -40px;
+  margin-bottom: 20px;
+}
+
+footer .container .uch p {
+  width: 240px;
+  margin-bottom: 15px;
+}
+
+footer .container .uch h3 {
+  margin-top: -40px;
+  margin-bottom: 20px;
+}
+footer h5{
+  width: 100%;
+  height: 1px;
+  margin-bottom: 50px;
+  margin-top: 40px;
+  background-color: white;
+}
+footer h4{
+  color: white;
+  text-align: center;
+}

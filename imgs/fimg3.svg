@@ -1,0 +1,22 @@
+<svg width="64" height="62" viewBox="0 0 64 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_1_362)">
+<ellipse cx="31.8382" cy="27" rx="17.8382" ry="17" fill="white"/>
+</g>
+<g clip-path="url(#clip0_1_362)">
+<path d="M38.1336 23.4692C37.6264 23.6812 37.0858 23.8218 36.5223 23.8901C37.102 23.5602 37.5445 23.0418 37.7525 22.417C37.212 22.7241 36.6152 22.9411 35.9792 23.0621C35.466 22.5413 34.7345 22.2188 33.9365 22.2188C32.3882 22.2188 31.1418 23.4164 31.1418 24.8846C31.1418 25.0958 31.1605 25.2989 31.2066 25.4923C28.8817 25.3842 26.8244 24.3223 25.4424 22.7046C25.2012 23.1036 25.0596 23.5602 25.0596 24.0518C25.0596 24.9748 25.5584 25.7929 26.3018 26.2666C25.8525 26.2585 25.4117 26.1342 25.0383 25.9384C25.0383 25.9465 25.0383 25.9571 25.0383 25.9676C25.0383 27.2627 26.0077 28.3385 27.2788 28.5863C27.0512 28.6456 26.8031 28.6741 26.5456 28.6741C26.3666 28.6741 26.1859 28.6643 26.0162 28.6286C26.3785 29.684 27.4067 30.4599 28.6293 30.4851C27.6778 31.1944 26.4698 31.6218 25.1619 31.6218C24.9326 31.6218 24.7126 31.6121 24.4927 31.5852C25.7314 32.3466 27.1996 32.7812 28.7828 32.7812C33.9288 32.7812 36.7423 28.7188 36.7423 25.1974C36.7423 25.0796 36.738 24.9658 36.732 24.8529C37.287 24.4775 37.7534 24.0087 38.1336 23.4692Z" fill="black"/>
+</g>
+<defs>
+<filter id="filter0_d_1_362" x="0" y="0" width="63.6764" height="62" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="7"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_362"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_362" result="shape"/>
+</filter>
+<clipPath id="clip0_1_362">
+<rect width="13.641" height="13" fill="white" transform="translate(24.4927 21)"/>
+</clipPath>
+</defs>
+</svg>
